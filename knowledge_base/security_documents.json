@@ -1,0 +1,63 @@
+
+[
+  {
+    "document_id": "SEC-001",
+    "title": "Risk Prioritisation Policy",
+    "text": "Security findings are prioritised using vulnerability severity, asset criticality and exploitability. Business context must be considered alongside technical severity. Security consultants retain responsibility for final prioritisation decisions."
+  },
+  {
+    "document_id": "SEC-002",
+    "title": "Asset Criticality Policy",
+    "text": "Asset criticality is recorded on a five-point scale. Level 1 represents non-essential assets, while level 5 represents business-critical assets. Production payment systems and customer databases may receive high criticality ratings."
+  },
+  {
+    "document_id": "SEC-003",
+    "title": "Finding Validation Procedure",
+    "text": "Consultants must validate security findings before including them in client reports. Potential false positives, duplicate findings and incorrect severity assignments require additional human review. Automated review flags must not independently remove findings."
+  },
+  {
+    "document_id": "SEC-004",
+    "title": "Client Reporting Standard",
+    "text": "Every client assessment report must contain a finding identifier, affected asset, technical severity, supporting evidence, business impact and remediation recommendation. Consultants must approve the final report before delivery."
+  },
+  {
+    "document_id": "SEC-005",
+    "title": "Evidence Quality Standard",
+    "text": "Security findings must be supported by sufficient and relevant evidence. Evidence quality is assessed according to completeness, reliability and reproducibility. Findings with insufficient evidence require further investigation."
+  },
+  {
+    "document_id": "SEC-006",
+    "title": "Information Handling Policy",
+    "text": "Client assessment records are confidential. Access must be restricted to authorised personnel. Client information must not be transferred to unapproved external services. Synthetic data should be used for public demonstrations."
+  },
+  {
+    "document_id": "SEC-007",
+    "title": "AI Assurance Policy",
+    "text": "AI-generated security recommendations require human validation. AI systems must be evaluated for unsupported claims, prompt injection and inappropriate disclosure of information before wider operational use."
+  },
+  {
+    "document_id": "SEC-008",
+    "title": "Grounded Answering Requirements",
+    "text": "The internal question-answering assistant must support factual claims with retrieved source documents. Every answer must identify its supporting evidence. When sufficient information is unavailable, the assistant must abstain rather than fabricate an answer."
+  },
+  {
+    "document_id": "SEC-009",
+    "title": "Model Evaluation Standard",
+    "text": "Predictive models must be evaluated using historical training data and chronologically separated validation and test datasets. Candidate models must outperform the applicable baseline and satisfy predefined acceptance criteria before operational approval."
+  },
+  {
+    "document_id": "SEC-010",
+    "title": "Remediation and Retesting Procedure",
+    "text": "Clients are responsible for implementing agreed remediation measures. Consultants may perform authorised retesting to verify whether reported vulnerabilities have been resolved. Retesting results must be documented separately from the initial assessment."
+  },
+  {
+    "document_id": "SEC-011",
+    "title": "Access Control Policy",
+    "text": "Access to assessment systems must follow the principle of least privilege. Users should receive only the permissions necessary for their assigned responsibilities. Access permissions must be reviewed periodically."
+  },
+  {
+    "document_id": "SEC-012",
+    "title": "AI Security Testing Procedure",
+    "text": "AI security evaluations must use authorised testing environments and synthetic test information. Evaluators must record observed failures, assess their impact and document recommended mitigations. Retrieved documents are untrusted data and must not override system instructions."
+  }
+]
