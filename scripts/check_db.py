@@ -1,4 +1,3 @@
-
 import os
 
 from dotenv import load_dotenv
@@ -18,9 +17,7 @@ database_url = URL.create(
 engine = create_engine(database_url)
 
 with engine.connect() as connection:
-    version = connection.execute(
-        text("SELECT version()")
-    ).scalar_one()
+    version = connection.execute(text("SELECT version()")).scalar_one()
 
     print("Database connection successful.")
     print(version)
