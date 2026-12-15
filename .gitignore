@@ -1,0 +1,47 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/**/.gitkeep
+
+# Model artifacts
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Operating system and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
