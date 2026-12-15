@@ -203,7 +203,7 @@ def main() -> None:
     print(f"Pairwise training examples: {len(y_pairs):,}")
 
     model = LogisticRegression(
-        C=1.0,
+        alpha=1.0,
         fit_intercept=False,
         max_iter=1000,
         random_state=SEED,
